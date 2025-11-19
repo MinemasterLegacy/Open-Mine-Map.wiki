@@ -20,6 +20,11 @@ IMPORTANT: To save any changes made in the config screen, you will need to click
 The default zoom sizes for OpenStreetMap tiles range from 0-18, with 0 being the whole world and 18 being the smallest tile available. This is the range that is usually permitted in OpenMineMap. Enabling Artifical Zoom will cause the smallest tile size to be scaled up in order to zoom in more. This results in a zoom range of 0-24, beyond what OpenStreetMap usually provides.
 
 ## • Snap Angle
+This is a feature that lets you quickly look in a specific direction using a keybind. This can be especially useful if you line it up with the building or city block you are building. This is based off of a Minecraft angle, not a Geographic one (meaing a value of "0" degrees will mean Minecraft North). When setting a snap angle, your current angle will automatically be entered, but it can be manually entered as well. When set, purple indicators for the snap angle will appear on the Hud Compass:
+
+<img width="468" height="80" alt="image" src="https://github.com/user-attachments/assets/3ba1d88e-8b31-4f1f-9277-a3a08642a483" />
+
+When the Snap angle key is pressed, your player character will snap to the nearest angle laterally to the direction you are currently facing. There is not a default key bound for this, you will need to set it manually.
 
 ## • RCM Uses
 
