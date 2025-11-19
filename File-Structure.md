@@ -4,6 +4,9 @@ All files related to OpenMineMap are stored in a special subfolder of Minecraft'
 ***
 # Tile Folders
 
+## • 1.0.0 - 1.3.0
+
+## • 1.4.0+
 
 ***
 # Other Files
