@@ -73,24 +73,85 @@ The exact values are as follows:
 # Tile Source
 <sub>This information primarily applies to OMM versions 1.4.0+</sub>
 
-## Setting a tile source
+## • Setting a tile source
 The tile source defines what tile provider you would like to load tiles from. By default, they are loaded directly from the base OpenStreetMap, but different providers can provide different map styles. OpenMineMap defines two other tile providers: [Humanitarian](https://wiki.openstreetmap.org/wiki/HOT_style) and [CyclOSM](https://wiki.openstreetmap.org/wiki/CyclOSM)
 
-## Adding a custom tile source
+## • Adding a custom tile source
 To add a custom tile source, you will need to modify the [tileSources.json](File-Structure#-tilesourcesjson), found within the [openminemap](File-Structure) folder. 
 
-Per [OpenStreetMap's Attribution Guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines), any applications that use OSM's data must display attribution that follows certain guidelines, and this extends to also attributing any Tile Provider that is used. Because OpenMineMap cannot include this information for every possible Url, this must be defined by the user. **When adding a custom Tile Url, you are responsible for adding the applicable attribution information.** 
+Per [OpenStreetMap's Attribution Guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines), any applications that use OSM's data must display attribution that follows certain guidelines, and this extends to also attributing any Tile Provider that is used. Because OpenMineMap cannot include this information for every possible source, this must be defined by the user. **When adding a custom Tile Source, you are responsible for adding the applicable attribution information.** 
 
 [OpenTopoMap](https://opentopomap.org) will be used here as an example addition. As of writing this, it is set to be discontinued, but it will still serve as a proper example. A full list of tile providers can be found [here](https://wiki.openstreetmap.org/wiki/Raster_tile_providers).
 
 ### Adding The Blank Fields
 
+<sub>See the [Verification](Configuration#verification) section for a complete example</sub>
+
+Append the following to tileSources.json:
+```
+    . . .
+    "https://www.openstreetmap.fr"
+      ]
+    },
+    {
+      "name": "",
+      "source_url": "",
+      "attribution": "",
+      "attribution_links": [
+        ""
+      ]
+    }
+  ]
+}
+```
+Each field listed here is required and will need to be filled out properly for OpenMineMap to load tiles 
+
 ### name
+This is the only field with no specific requirements. It will be used in-game and in the (config file)[File-Structure#-configtxt] to tell your Tile source apart from the others, so make sure it's something identifiable. I'll use `OpenTopoMap` for this example.
 
 ### source_url
+This is the web url that tiles will be provided from. All urls entered here must have a `{z}`, `{x}`, and `{y}` field, which define the zoom, x, and y parameters of any given tile request. Most urls also have an `{s}` field, which defines a subdomain.
+
+OpenStreetMap's tile provider list provides this field for us. In the case of OpenTopoMap, the source url is `https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png`.
 
 ### attribution
+This field defines the text that will be shown on the bottom right of the Fullscreen map. It should list attribution information for the source provider you are using, as well as have text that links to the attributors. The easiest way to determine what this should be is to go to the web map of the tile service provider, which will contain attribution information (usually in the bottom right corner):
+
+<img width="471" height="29" alt="image" src="https://github.com/user-attachments/assets/6ff79e8d-e3d9-42d0-86cf-ca58862a5267" />
+
+<sub>Found on [opentopomap.org](https://opentopomap.org)</sub>
+
+Here we can see that there are 2 things we need to include: STRM and <sub>of course</sub> OpenTopoMap. We will also need to include the "CC-BY-SA" license. Attribution for OpenStreetMap is automatically appended by the mod, so we don't need to worry about attribution for them.
+
+The specific formatting and order for this isn't too important, as long as it's clear what each thing is. I settled on this:
+```
+map data: STRM | style: OpenTopoMap (CC-BY-SA)
+```
+We will also need to tell OpenMineMap what text should be linkable. To do this, surround each string of linkable text with brackets, like so:
+```
+map data: {STRM} | style: {OpenTopoMap} ({CC-BY-SA})
+```
 
 ### attribution_links
+This is a list of fields that define what the links in the attribution field will be. The links will be applied to the attribution field in the same order we put them here, meaning the order should be:
+ - STRM: `http://viewfinderpanoramas.org`
+ - OpenTopoMap: `https://opentopomap.org`
+ - CC-BY-SA: `https://creativecommons.org/licenses/by-sa/3.0`
 
 ### Verification
+By the end of this whole process, your new tile source should look something like this:
+```
+. . .
+{
+    "name": "OpenTopoMap",
+    "source_url": "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+    "attribution": "map data: {STRM} | style: {OpenTopoMap} ({CC-BY-SA})",
+    "attribution_links": [
+        "http://viewfinderpanoramas.org",
+        "https://opentopomap.org"
+        "https://creativecommons.org/licenses/by-sa/3.0"
+    ]
+}
+. . .
+```
+
