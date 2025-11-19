@@ -9,10 +9,13 @@ IMPORTANT: To save any changes made in the config screen, you will need to click
 Configuring the Hud is the first option in the menu. It allows you to change the size and position of OpenMineMap's Hud elements, namely the map and strip compass.
 
 ## • Map
+The map can be resized in all 4 directions, and can be repositioned, all by clicking and dragging. The minimun width and height for the Hud Map is 20. There are no restrictions on where it can be placed.
 
 ## • Compass
+The compass can only be resized laterally, but can be repositioned to anywhere. The minimum width for the compass is 20.
 
 ## • Save, Exit, Reset
+These options are found at the center of the screen. Similar to the main configuration screen, the checkmark button saves your configuration before exiting, while the x button doesn't. There is also the reset button, which will set the positions and dimensions of both Hud elements to their defaults.
 
 ***
 # General
@@ -68,3 +71,10 @@ The exact values are as follows:
 
 ***
 # Tile Source
+<sub>This information primarily applies to OMM versions 1.4.0+</sub>
+
+## Setting a tile source
+
+The tile source defines what tile provider you would like to load tiles from. By default, they are loaded directly from the base OpenStreetMap, but different providers can provide different map styles. OpenMineMap defines two other tile providers: [Humanitarian](https://wiki.openstreetmap.org/wiki/HOT_style) and [CyclOSM](https://wiki.openstreetmap.org/wiki/CyclOSM)
+
+## Adding a custom tile source
