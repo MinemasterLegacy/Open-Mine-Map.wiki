@@ -148,7 +148,7 @@ By the end of this whole process, your new tile source should look something lik
     "attribution": "map data: {STRM} | style: {OpenTopoMap} ({CC-BY-SA})",
     "attribution_links": [
         "http://viewfinderpanoramas.org",
-        "https://opentopomap.org"
+        "https://opentopomap.org",
         "https://creativecommons.org/licenses/by-sa/3.0"
     ]
 }
