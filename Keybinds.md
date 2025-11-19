@@ -12,3 +12,13 @@ The default key binds for OpenMineMap are as follows:
 
 ***
 # Keybinds
+
+## • Open Fullscreen Map
+
+## • Zoom In/Out (HUD)
+
+## • Toggle Map (HUD)
+
+## • Copy Coordinates to Clipboard
+
+## • Snap to Angle
