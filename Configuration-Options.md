@@ -1,0 +1,1 @@
+OpenMineMap has a decent number of configuration options, which are all explained (or soon will be) as in depth as possible here.
