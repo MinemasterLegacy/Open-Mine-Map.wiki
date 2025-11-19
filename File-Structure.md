@@ -23,3 +23,6 @@ It's best not to modify this file directly. The code that reads it is admittedly
 
 ## • location.kml
 This is the file that is used to open Google Earth Pro whenever the option to do so is selected in the [Fullscreen Map](Fullscreen-Map)'s [Right Click Menu.](Fullscreen-Map#right-click-menu) You can find more info [here](Fullscreen-Map#-open-in).
+
+## • tileSources.kml
+*Upcoming in 1.4.0*
