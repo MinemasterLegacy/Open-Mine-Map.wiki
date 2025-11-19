@@ -4,9 +4,10 @@ All files related to OpenMineMap are stored in a special subfolder of Minecraft'
 ***
 # Tile Folders
 
-## • 1.0.0 - 1.3.0
-
 ## • 1.4.0+
+
+## • 1.0.0 - 1.3.0
+Tiles are stored in the folders /openminemap/<0-18>, corresponding to the zoom levels of OpenSteetMap tiles. Tiles are stored indefinitely, and can only be removed via manual deletion from a file manager. However, all tiles will be purged when the Tile Url is changed, in order to make way for the new, presumably different tiles.
 
 ***
 # Other Files
