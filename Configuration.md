@@ -31,6 +31,7 @@ When the Snap angle key is pressed, your player character will snap to the neare
 Depending on what world/server you are on, you may not have permissions for /tp or /tpll. Additonally, the tpll command just doesn't exist in singleplayer. To maintain functionality on the Fullscreen Map, this option allows you to change what command the [Teleport Here](Fullscreen-Map#-teleport-here) of the [Right Click Menu](Fullscreen-Map#right-click-menu) feature uses.
 
 ## • Reverse Scroll
+Enabling this option will invert the scrolling of your mouse for the [Configuration Screen](Configuration) and [Fullscreen Map](Fullscreen-Map)'s [Zooming](Fullscreen-Map#-zooming).
 
 ***
 # Overlays
