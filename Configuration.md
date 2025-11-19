@@ -74,7 +74,23 @@ The exact values are as follows:
 <sub>This information primarily applies to OMM versions 1.4.0+</sub>
 
 ## Setting a tile source
-
 The tile source defines what tile provider you would like to load tiles from. By default, they are loaded directly from the base OpenStreetMap, but different providers can provide different map styles. OpenMineMap defines two other tile providers: [Humanitarian](https://wiki.openstreetmap.org/wiki/HOT_style) and [CyclOSM](https://wiki.openstreetmap.org/wiki/CyclOSM)
 
 ## Adding a custom tile source
+To add a custom tile source, you will need to modify the [tileSources.json](File-Structure#-tilesourcesjson), found within the [openminemap](File-Structure) folder. 
+
+Per [OpenStreetMap's Attribution Guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines), any applications that use OSM's data must display attribution that follows certain guidelines, and this extends to also attributing any Tile Provider that is used. Because OpenMineMap cannot include this information for every possible Url, this must be defined by the user. **When adding a custom Tile Url, you are responsible for adding the applicable attribution information.** 
+
+[OpenTopoMap](https://opentopomap.org) will be used here as an example addition. As of writing this, it is set to be discontinued, but it will still serve as a proper example. A full list of tile providers can be found [here](https://wiki.openstreetmap.org/wiki/Raster_tile_providers).
+
+### Adding The Blank Fields
+
+### name
+
+### source_url
+
+### attribution
+
+### attribution_links
+
+### Verification
