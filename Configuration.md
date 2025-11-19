@@ -29,7 +29,7 @@ This is a feature that lets you quickly look in a specific direction using a key
 
 When the Snap angle key is pressed, your player character will snap to the nearest angle laterally to the direction you are currently facing. There is not a default key bound for this, you will need to set it manually.
 
-## • RCM Uses
+## • RCM (Right Click Menu) Uses
 Depending on what world/server you are on, you may not have permissions for /tp or /tpll. Additonally, the tpll command just doesn't exist in singleplayer. To maintain functionality on the Fullscreen Map, this option allows you to change what command the [Teleport Here](Fullscreen-Map#-teleport-here) of the [Right Click Menu](Fullscreen-Map#right-click-menu) feature uses.
 
 ## • Reverse Scroll
