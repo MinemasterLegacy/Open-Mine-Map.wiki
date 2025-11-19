@@ -25,6 +25,8 @@ This is a feature that lets you quickly look in a specific direction using a key
 
 <img width="468" height="80" alt="image" src="https://github.com/user-attachments/assets/3ba1d88e-8b31-4f1f-9277-a3a08642a483" />
 
+<sub>The Hud compass with snap angle indicators</sub>
+
 When the Snap angle key is pressed, your player character will snap to the nearest angle laterally to the direction you are currently facing. There is not a default key bound for this, you will need to set it manually.
 
 ## • RCM Uses
@@ -35,9 +37,31 @@ Enabling this option will invert the scrolling of your mouse for the [Configurat
 
 ***
 # Overlays
+For overlays that determine whether or not certain elements appear, the following display levels apply:
+ - None: No rendering of that element
+ - Self: Only your player character is renderer
+ - Local: Only local players are rendered
+
+<sub>If I ever add a server integration to this mod, an "All" display level will also be added</sub>
 
 ## • Players
+Change the visibility of players on your map.
 
 ## • Directions
+Change the visibility of direction indicators on your map. If the permission level for direction indicators is higher than the one for players, a special indicator will be used.
+
+<img width="207" height="131" alt="image" src="https://github.com/user-attachments/assets/d341c052-62aa-4b5f-9c16-f41e6a5c6f6b" />
+
+<sub>A "normal" direction indicator (left) and a "special" direction indicator (right)</sub>
 
 ## • Altitude Shading
+If you are trying to locate a player with OpenMineMap, it can be hard to tell where exactly they are vertically. Altitude Shading helps with this by shading other players based on their height in relation to you. Players higher than you are lightened and players lower than you are darkened.
+
+The exact values are as follows:
+ - Differences of less then +/- 16 have no change
+ - Differences of +/- 16 to +/- 80 range from 0% brightness change to ~50% (120/255)
+ - Differences of more then +/- 80 change are capped at ~50%
+
+<img width="172" height="121" alt="image" src="https://github.com/user-attachments/assets/6a550a9b-455c-496d-82c9-1ee5be6a9a9e" />
+
+<sub>Example of Altitude Shading</sub>
