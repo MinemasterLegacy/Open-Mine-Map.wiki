@@ -1,5 +1,5 @@
 # Summary
-All files related to OpenMineMap are stored in a special subfolder of Minecraft's root directory, "openminemap". This contains tile images, as well as config files and other files used by OpenMineMap.
+All files related to OpenMineMap are stored in a special subfolder of Minecraft's root directory, "openminemap". This includes tile images, as well as config files and other files used by OpenMineMap.
 
 ***
 # Tile Folders
