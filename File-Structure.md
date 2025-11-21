@@ -19,10 +19,37 @@ Any options with a preceeding "§" are session parameters. They are saved to thi
 
 It's best not to modify this file directly. The code that reads it is admittedly quite fragile, and there isn't anything you would need to modify that couldn't be changed in other ways.
 
+**File Structure:**
+```
+Parameter1 : value1
+ParameterA : valueAB
+OnceUponAParameter : valueX
+...
+```
+
 <sub>If you really want to use any developer options, they can only be changed directly from this file (;</sub>
 
 ## • location.kml
 This is the file that is used to open Google Earth Pro whenever the option to do so is selected in the [Fullscreen Map](Fullscreen-Map)'s [Right Click Menu.](Fullscreen-Map#right-click-menu) You can find more info [here](Fullscreen-Map#-open-in).
 
 ## • tileSources.json
-*Upcoming in 1.4.0*
+Defines custom tile sources for OpenMineMap to load from. OpenStreetMap is used by default, but more can be added here. ([More info on tile sources](Configuration#tile-source))
+
+**File Structure:**
+```
+{
+  "sources": [
+    {
+      "name": "Example Name",
+      "source_url": "https://tile.map.example/{z}/{x}/{y}.png",
+      "attribution": "Tiles style by {Example}, hosted by {Example}",
+      "attribution_links": [
+        "https://www.example.org",
+        "https://www.exampletwo.com"
+      ]
+    }, ... {
+      ...
+    }
+  ]
+}
+```
