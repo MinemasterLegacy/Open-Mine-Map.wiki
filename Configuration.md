@@ -163,7 +163,7 @@ The errors that OpenMineMap will give are generally self-explanatory. The list o
  - `Source Url is not a valid link.` and `At least one Attribution Link is not a valid link.`: Pattern verification is run for all links . If verification does not pass, this error will occour. This may also indicate mismatched brackets.
  - `Bracket placement for Source Url is invalid.` and `Bracket placement for Attribution is invalid.`: Indicates an error when parsing the bracket fields. Brackets should always be in open and close pairs (`{#}`), and brackets should not contain other brakcets.
  - `Mismatched number of links between Attribution Links list and Attribution string.`: The number of bracket fields for links listed in the source_url must match the amount of links listed in attribution_links. 
- - Source Url is missing an X/Y/Zoom field.`: The source_url must always contain these bracket fields so that OpenMineMap can properly request tiles from the tile source. Ensure that your x/y/z fields are contained within brackets.
+ - `Source Url is missing an X/Y/Zoom field.`: The source_url must always contain these bracket fields so that OpenMineMap can properly request tiles from the tile source. Ensure that your x/y/z fields are contained within brackets.
 
 <img width="640" height="329" alt="image" src="https://github.com/user-attachments/assets/56a37fa9-9d85-4543-9532-932cad4c3440" />
 
