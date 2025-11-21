@@ -154,4 +154,17 @@ By the end of this whole process, your new tile source should look something lik
 }
 . . .
 ```
+At this point, you can attempt to start OpenMineMap and see if your tile source loads successfully. OpenMineMap runs several tests to check for inconsistencies, and any that it detects will be sent as a chat message when you join a world. If any inconsistencies are detected, the tile source will not show up as a config option in the config menu. If OpenMineMap doesn't know what tile source to use, it will default to OpenStreetMap.
 
+The errors that OpenMineMap will give are generally self-explanatory. The list of possible errors is as follows:
+ - `tileSources.json is formatted incorrectly.`: Some error occoured becuase of invalid formatting with the file. This ususally due to a quotation/bracket that is missing its pair.
+ - `Blank TileUrl detected. This may be due to invalid file formatting.`: This usually means that the placement of parameters is incorrect.
+ - `At least one required field is blank.`: Ocoours is any of the four fields (name, source_url, attribution, attribution_links) is blank.
+ - `Source Url is not a valid link.` and `At least one Attribution Link is not a valid link.`: Pattern verification is run for all links . If verification does not pass, this error will occour. This may also indicate mismatched brackets.
+ - `Bracket placement for Source Url is invalid.` and `Bracket placement for Attribution is invalid.`: Indicates an error when parsing the bracket fields. Brackets should always be in open and close pairs (`{#}`), and brackets should not contain other brakcets.
+ - `Mismatched number of links between Attribution Links list and Attribution string.`: The number of bracket fields for links listed in the source_url must match the amount of links listed in attribution_links. 
+ - Source Url is missing an X/Y/Zoom field.`: The source_url must always contain these bracket fields so that OpenMineMap can properly request tiles from the tile source. Ensure that your x/y/z fields are contained within brackets.
+
+<img width="640" height="329" alt="image" src="https://github.com/user-attachments/assets/56a37fa9-9d85-4543-9532-932cad4c3440" />
+
+<sub>Image of OpenTopoMap successfully loaded into OpenMineMap. Tiles load and attribution shows successfully</sub>
