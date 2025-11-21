@@ -74,7 +74,7 @@ The exact values are as follows:
 <sub>This information primarily applies to OMM versions 1.4.0+</sub>
 
 ## • Setting a tile source
-The tile source defines what tile provider you would like to load tiles from. By default, they are loaded directly from the base OpenStreetMap, but different providers can provide different map styles. OpenMineMap defines two other tile providers: [Humanitarian](https://wiki.openstreetmap.org/wiki/HOT_style) and [CyclOSM](https://wiki.openstreetmap.org/wiki/CyclOSM)
+The tile source defines what tile provider you would like to load tiles from. By default, they are loaded directly from the base OpenStreetMap, but different providers can provide different map styles. OpenMineMap defines two other tile providers: [Humanitarian](https://wiki.openstreetmap.org/wiki/HOT_style) and [CyclOSM](https://wiki.openstreetmap.org/wiki/CyclOSM).
 
 ## • Adding a custom tile source
 To add a custom tile source, you will need to modify the [tileSources.json](File-Structure#-tilesourcesjson), found within the [openminemap](File-Structure) folder. 
@@ -104,7 +104,7 @@ Append the following to tileSources.json:
   ]
 }
 ```
-Each field listed here is required and will need to be filled out properly for OpenMineMap to load tiles 
+Each field listed here is required and will need to be filled out properly for OpenMineMap to load tiles.
 
 ### name
 This is the only field with no specific requirements. It will be used in-game and in the (config file)[File-Structure#-configtxt] to tell your Tile source apart from the others, so make sure it's something identifiable. I'll use `OpenTopoMap` for this example.
