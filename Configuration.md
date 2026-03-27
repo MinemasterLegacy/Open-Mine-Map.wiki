@@ -1,5 +1,5 @@
 # Summary
-OpenMineMap has a decent number of configuration options, which are all explained (or soon will be) as in depth as possible here. All options listed here can be found and modified using the [Configuration Button](Fullscreen-Map#-configuration), which is found in the [Fullscreen Map](Fullscreen-Map). All configuration settings are found in the [config.txt](File-Structure#-configtxt) file
+OpenMineMap has a large number of configuration options, which are all explained (or soon will be) as in depth as possible here. All options listed here can be found and modified using the [Configuration Button](Fullscreen-Map#-configuration), which is found in the [Fullscreen Map](Fullscreen-Map). All configuration settings are stored in the [config.txt](File-Structure#-configtxt) file
 
 ## • Save & Exit
 IMPORTANT: To save any changes made in the config screen, you will need to click the checkmark button on the right side of the config screen. If you want to exit without saving your changes, you can use the x button or the escape key.
