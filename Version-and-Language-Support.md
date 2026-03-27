@@ -7,7 +7,7 @@ OpenMineMap requires the Fabric mod loader to run, and there are no plans to sup
 
 ## • Modern Minecraft
 
-As of 1.5.1, Minecraft versions 1.21.1 - 1.21.10 are supported. This will change over time as build teams update and older versions are no longer used in the project.
+As of 1.7.0 <sub>upcoming</sub>, Minecraft versions 1.21.4 - 1.21.11 are supported. This will change over time as build teams update and older versions are no longer used in the project.
 
 ## • Older Minecraft
 
@@ -15,7 +15,7 @@ For Minecraft version 1.12.2, another mod called Terramap is availible for the F
 
 # Language Support
 
-As of 1.5.1, OpenMineMap offers full support for the following languages:
+As of 1.6.3, OpenMineMap offers full support for the following languages:
 
  - Traditional Chinese
 <sub>Provided by Longhi</sub>
@@ -23,6 +23,8 @@ As of 1.5.1, OpenMineMap offers full support for the following languages:
 <sub>Provided by Longhi</sub>
  - Spanish
 <sub>Provided by Deivid</sub>
+
+Additionally, partial support is available for the following languages:
  - French
 <sub>Provided by MaxLananas</sub>
  - Russian
@@ -38,4 +40,4 @@ As of 1.5.1, OpenMineMap offers full support for the following languages:
  - Italian
 <sub>Provided by MaxLananas</sub>
 
-If you are part of the BuildTheEarth project and would like to provide translations, contact me (@minemasterlegacy) on Discord.
+If you are part of the BuildTheEarth project and would like to provide translations (even if your language already has a translator), contact me (@minemasterlegacy) on Discord.
