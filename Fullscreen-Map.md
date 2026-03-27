@@ -81,3 +81,21 @@ Can be used to open the selected location in one of the following applications:
  - Apple Maps
 
 <sub>\*This option doesn't open Google Earth Pro directly, it instead prompts your system to open a .kml file. The default application for this is usually Google Earth Pro, but if it isn't, an alternate application will be opened.</sub>
+
+## • Create Waypoint
+Takes you to the waypoint creation section of the [Waypoint Screen](Waypoints#waypoint-screen), with the coordinate fields already filled out based on the selected location.
+
+## • Edit Waypoint
+Similar to the Create Waypoint option, but the section will instead show the edit menu for the selected waypoint.
+
+## • Reverse Search
+Uses [photon](https://photon.komoot.io/) to return the name of the selected location or structure. If photon cannot find an associated name, a generic error message will show. 
+
+## • View On Map
+Pans the map to the selected waypoint.
+
+## • Unpin
+Unpins the selected waypoint from the [Pinned wayponts section](Waypoints#pinned-waypoints).
+
+## • Set Snap Angle
+Sets your snap angle config value to the one assigned to the selected waypoint.
