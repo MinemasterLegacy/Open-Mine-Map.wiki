@@ -38,6 +38,9 @@ Depending on what world/server you are on, you may not have permissions for /tp 
 ## • Reverse Scroll
 Enabling this option will invert the scrolling of your mouse for the [Configuration Screen](Configuration) and [Fullscreen Map](Fullscreen-Map)'s [Zooming](Fullscreen-Map#-zooming).
 
+## • Zoom Strength
+Sets the zoom strength of the fullscreen map, which changes how much you will zoom in for each scroll input of the mouse. This does not affect the zoom strength of the zoom in/out buttons or keybinds; they are hard-coded to be 1.
+
 ***
 # Overlays
 For overlays that determine whether or not certain elements appear, the following display levels apply:
@@ -56,6 +59,9 @@ Change the visibility of direction indicators on your map. If the permission lev
 <img width="207" height="131" alt="image" src="https://github.com/user-attachments/assets/d341c052-62aa-4b5f-9c16-f41e6a5c6f6b" />
 
 <sub>A "normal" direction indicator (left) and a "special" direction indicator (right)</sub>
+
+## • Hover Names
+If enabled, you can view the name of a player on the map by hovering over them with your mouse cursor.
 
 ## • Altitude Shading
 If you are trying to locate a player with OpenMineMap, it can be hard to tell where exactly they are vertically. Altitude Shading helps with this by shading other players based on their height in relation to you. Players higher than you are lightened and players lower than you are darkened.
