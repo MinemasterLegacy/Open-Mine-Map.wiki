@@ -113,7 +113,7 @@ Append the following to tileSources.json:
 Each field listed here is required and will need to be filled out properly for OpenMineMap to load tiles.
 
 ### name
-This is the only field with no specific requirements. It will be used in-game and in the (config file)[File-Structure#-configtxt] to tell your Tile source apart from the others, so make sure it's something identifiable. I'll use `OpenTopoMap` for this example.
+This is the only field with no specific requirements. It will be used in-game and in the [config.txt](File-Structure#-configtxt) to tell your Tile source apart from the others, so make sure it's something identifiable. I'll use `OpenTopoMap` for this example.
 
 ### source_url
 This is the web url that tiles will be provided from. All urls entered here must have a `{z}`, `{x}`, and `{y}` field, which define the zoom, x, and y parameters of any given tile request. Most urls also have an `{s}` field, which defines a subdomain.
@@ -127,7 +127,7 @@ This field defines the text that will be shown on the bottom right of the Fullsc
 
 <sub>Found on [opentopomap.org](https://opentopomap.org)</sub>
 
-Here we can see that there are 2 things we need to include: STRM and <sub>of course</sub> OpenTopoMap. We will also need to include the "CC-BY-SA" license. Attribution for OpenStreetMap is automatically appended by the mod, so we don't need to worry about attribution for them.
+Here we can see that there are 2 things we need to include: STRM and <sub>of course</sub> OpenTopoMap. We will also need to include the "CC-BY-SA" license. Attribution for OpenStreetMap is automatically appended by the mod, so we don't need to worry about attributing them.
 
 The specific formatting and order for this isn't too important, as long as it's clear what each thing is. I settled on this:
 ```
@@ -163,11 +163,11 @@ By the end of this whole process, your new tile source should look something lik
 At this point, you can attempt to start OpenMineMap and see if your tile source loads successfully. OpenMineMap runs several tests to check for inconsistencies, and any that it detects will be sent as a chat message when you join a world. If any inconsistencies are detected, the tile source will not show up as a config option in the config menu. If OpenMineMap doesn't know what tile source to use, it will default to OpenStreetMap.
 
 The errors that OpenMineMap will give are generally self-explanatory. The list of possible errors is as follows:
- - `tileSources.json is formatted incorrectly.`: Some error occoured becuase of invalid formatting with the file. This ususally due to a quotation/bracket that is missing its pair.
+ - `tileSources.json is formatted incorrectly.`: Some error occurred because of invalid formatting with the file. This usually due to a quotation/bracket that is missing its pair.
  - `Blank TileUrl detected. This may be due to invalid file formatting.`: This usually means that the placement of parameters is incorrect.
- - `At least one required field is blank.`: Ocoours is any of the four fields (name, source_url, attribution, attribution_links) is blank.
- - `Source Url is not a valid link.` and `At least one Attribution Link is not a valid link.`: Pattern verification is run for all links . If verification does not pass, this error will occour. This may also indicate mismatched brackets.
- - `Bracket placement for Source Url is invalid.` and `Bracket placement for Attribution is invalid.`: Indicates an error when parsing the bracket fields. Brackets should always be in open and close pairs (`{#}`), and brackets should not contain other brakcets.
+ - `At least one required field is blank.`: Occurs if any of the four fields (name, source_url, attribution, attribution_links) is blank.
+ - `Source Url is not a valid link.` and `At least one Attribution Link is not a valid link.`: Pattern verification is run for all links . If verification does not pass, this error will occurr. This may also indicate mismatched brackets.
+ - `Bracket placement for Source Url is invalid.` and `Bracket placement for Attribution is invalid.`: Indicates an error when parsing the bracket fields. Brackets should always be in open and close pairs (`{#}`), and brackets should not contain other brackets.
  - `Mismatched number of links between Attribution Links list and Attribution string.`: The number of bracket fields for links listed in the source_url must match the amount of links listed in attribution_links. 
  - `Source Url is missing an X/Y/Zoom field.`: The source_url must always contain these bracket fields so that OpenMineMap can properly request tiles from the tile source. Ensure that your x/y/z fields are contained within brackets.
 
