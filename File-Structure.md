@@ -33,8 +33,35 @@ OnceUponAParameter : valueX
 ## • location.kml
 This is the file that is used to open Google Earth Pro whenever the option to do so is selected in the [Fullscreen Map](Fullscreen-Map)'s [Right Click Menu.](Fullscreen-Map#right-click-menu) You can find more info [here](Fullscreen-Map#-open-in).
 
-## • tileSources.json
+## • rasters.json<sub>1.8.0+</sub>
+Defines custom rasters for OpenMineMap to load from. OpenStreetMap is used by default, but extra base and overlay rasters can be added here in-game via the [raster menu](Rasters).
+
+When updating to 1.8.0+, this file will be generated from the existing [tileSources.json](File-Structure#-tileSourcesjson) file.
+
+**File Structure:**
+```
+{
+  "sources": [
+    {
+      "name": "Example Name",
+      "source_url": "https://tile.map.example/{z}/{x}/{y}.png",
+      "attribution": "Tiles style by {Example}, hosted by {Example}",
+      "attribution_links": [
+        "https://www.example.org",
+        "https://www.exampletwo.com"
+      ],
+      "layerType": "base/overlay"
+    }, ... {
+      ...
+    }
+  ]
+}
+```
+
+## • tileSources.json<sub>1.7.2-</sub>
 Defines custom tile sources for OpenMineMap to load from. OpenStreetMap is used by default, but more can be added here. ([More info on tile sources](Configuration#tile-source))
+
+When updating to 1.8.0+, this file will be renamed to tileSources.json.old and no longer utilized. It is replaced by [rasters.json](File-Structure#-rasstersjson).
 
 **File Structure:**
 ```
@@ -54,3 +81,9 @@ Defines custom tile sources for OpenMineMap to load from. OpenStreetMap is used 
   ]
 }
 ```
+
+## • apiKeys.txt
+Stores API keys for raster presets that require it. 
+
+## • searchHistory.json
+Stores the previous 50 location search queries and their results. Searches saved to history can then be accessed from the search bar. 
