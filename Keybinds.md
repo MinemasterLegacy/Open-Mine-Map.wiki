@@ -27,3 +27,6 @@ When pressed, this keybind will copy your current geographical coordinates to th
 
 ## • Snap to Angle
 When pressed, this button will set your player's yaw to the current snap angle.
+
+## • Open Raster Screen
+When pressed, this button will open the [Raster Configuration Screen](Rasters).
